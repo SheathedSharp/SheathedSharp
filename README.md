@@ -1,43 +1,22 @@
-<!--
- * @Author: SheathedSharp z404878860@163.com
- * @Date: 2024-11-08 20:19:18
--->
-<!-- Greeting -->
-# Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+# ZayJu
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2D9EF1&center=true&vCenter=true&random=false&width=500&lines=Full-Stack++%7C+Mobile+App++%7C+ML+Developer;" alt="Typing SVG" />
-</p>
+I build developer tools, local service runtimes, and macOS utilities in Shenzhen. Most of my current work serves both human developers and coding agents.
 
-<!--Introduction -->
-I'm SheathedSharp! looking to solve real-world problems. I'm passionate about creating software and tools to help people, exploring the frontiers of AI. if you find my project interesting, at least your star could make someone's day.
-<br>
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b></em>
+## Selected work
 
-<!-- CSDN Profile View Count -->
+| Project | What it does | Links |
+|---|---|---|
+| [option-berth](https://github.com/SheathedSharp/option-berth) | Per-worktree service lifecycle manager and causal debugger in Go, with a CLI and stdio MCP server. | [Docs](https://oberth.zayju.de/) |
+| [Bregda](https://github.com/SheathedSharp/bregda) | Keyboard-first macOS default browser picker with native Liquid Glass UI and two-stage Chrome profile switching, written in Swift 6. | [Releases](https://github.com/SheathedSharp/bregda/releases/latest) |
+| [my-taste](https://github.com/SheathedSharp/my-taste) | Global rules, hand-written skills, and hook gates that configure multiple coding agents from one repository. | [AGENTS.md](https://github.com/SheathedSharp/my-taste/blob/main/AGENTS.md) |
+| [postureCompliance-monitor](https://github.com/SheathedSharp/postureCompliance-monitor) | Posture compliance monitoring and ML prediction for retinal detachment rehabilitation. | [Published paper](https://www.maxapress.com/article/doi/10.48130/vns-0025-0014) |
 
-<p>
-  <a href="https://blog.csdn.net/Zchengjisihan?spm=1019.2139.3001.5343"><img src="https://img.shields.io/badge/My%20Chinese%20Blog-Click-red?style=social&logo=CSDN"></img>
-  </a>
-  <img src="https://img.shields.io/badge/My%20Blog%20Views-578553-blue?style=social">
-  </img>
-  <img src="https://img.shields.io/badge/Posts-121-green?style=social">
-  </img>
-  <img src="https://img.shields.io/badge/Followers-5272-orange?style=social">
-  </img>
-</p>
+Install `oberth` and `bregda` through [homebrew-tap](https://github.com/SheathedSharp/homebrew-tap).
 
-<!-- Github Profile View Count -->
+## Focus
 
-<p>
-  <a href="https://github.com/SheathedSharp/"><img src="https://img.shields.io/github/followers/SheathedSharp?color=%234CC61E&label=GitHub%20Followers%20%3A"/></a>
-  <a href="https://github.com/SheathedSharp?tab=repositories"><img src="https://badges.frapsoft.com/os/v2/open-source.svg?v=103"/></a>
-  <a href="mailto:z404878860@163.com?subject=[GitHub]%20🔥%20Prise%20de%20contact&body=Bonjour%20Stan%2C%0A%0AJe%20viens%20vers%20toi%20aujourd%27hui%20apr%C3%A8s%20avoir%20vu%20ton%20profil%20GitHub%20pour%20..."><img src="https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg"/></a>
-</p>
-  
+Go, Swift, TypeScript, Python, MCP tooling, and full-stack systems.
 
-### Languages and Tools
+## Links
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) 
-
-<h4 align="center">Thanks for visiting!</h4>
+[CSDN Blog](https://blog.csdn.net/Zchengjisihan) · [Zhihu](https://www.zhihu.com/people/zhen-zhen-xin-17) · [ORCID](https://orcid.org/0009-0005-3790-1632) · [z404878860@163.com](mailto:z404878860@163.com)
